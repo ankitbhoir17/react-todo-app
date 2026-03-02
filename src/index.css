@@ -1,0 +1,67 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Center app */
+body {
+  background-color: #f4f6f8;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* Heading */
+h1 {
+  font-size: 60px;
+  margin-bottom: 25px;
+}
+/* Main container */
+.app {
+  background: white;
+  padding: 160px;
+  width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Input */
+input {
+  font-size: 28px;
+  padding: 20px;
+  width: 80%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+/* Button */
+button {
+  padding: 20px 30px;
+  margin-left: 5px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  font-size: 28px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Todo item */
+.todo-item {
+  margin: 10px 0;
+  font-size: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
